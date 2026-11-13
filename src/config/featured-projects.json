@@ -100,6 +100,24 @@
       "demoUrl": "https://ceart.minim-labs.app",
       "private": true,
       "building": true
+    },
+    {
+      "name": "Fishduction",
+      "summary": {
+        "es": "Juego arcade de pesca alienígena para móvil: baja la garra esquivando monstruos, sube enganchando todos los que puedas y derríbalos a tiros en el aire. Pesca del día igual para todos con racha y resultado compartible, tres planetas con su jefe y un bestiario de 30 especies.",
+        "en": "Alien fishing arcade game for mobile: drop the claw dodging monsters, hook as many as you can on the way up and shoot them out of the sky. A daily catch that's the same for everyone, with streaks and shareable results, three planets with their own boss and a bestiary of 30 species."
+      },
+      "stack": [
+        "TypeScript",
+        "Phaser",
+        "Vite",
+        "Capacitor",
+        "Firebase",
+        "AdMob"
+      ],
+      "image": "/projects/fishduction.jpg",
+      "private": true,
+      "building": true
     }
   ]
 }
