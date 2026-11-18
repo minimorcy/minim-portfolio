@@ -77,7 +77,7 @@
       "demoUrl": "https://battlelens.minim-labs.app",
       "repoUrl": "https://github.com/minimorcy/battlelens",
       "private": false,
-      "building": true
+      "building": false
     },
     {
       "name": {
