@@ -80,6 +80,44 @@
       "building": false
     },
     {
+      "name": "Fishduction",
+      "summary": {
+        "es": "Juego arcade de pesca alienígena para móvil: baja la garra esquivando monstruos, sube enganchando todos los que puedas y derríbalos a tiros en el aire. Pesca del día igual para todos con racha y resultado compartible, tres planetas con su jefe y un bestiario de 30 especies.",
+        "en": "Alien fishing arcade game for mobile: drop the claw dodging monsters, hook as many as you can on the way up and shoot them out of the sky. A daily catch that's the same for everyone, with streaks and shareable results, three planets with their own boss and a bestiary of 30 species."
+      },
+      "stack": [
+        "TypeScript",
+        "Phaser",
+        "Vite",
+        "Capacitor",
+        "Firebase",
+        "AdMob"
+      ],
+      "image": "/projects/fishduction.jpg",
+      "demoUrl": "https://play.google.com/store/apps/details?id=app.minimlabs.fishduction",
+      "private": true,
+      "building": false
+    },
+    {
+      "name": "Cliffhanger",
+      "summary": {
+        "es": "App para seguir series y películas: qué capítulo toca ver, próximos estrenos y avisos push cuando sale un capítulo nuevo o una película llega a una plataforma en España. Datos de TMDB, favoritos, directores a seguir e importación de listas de JustWatch, como PWA instalable.",
+        "en": "App to track TV shows and movies: which episode is next, upcoming releases and push notifications when a new episode airs or a movie lands on a streaming platform in Spain. TMDB data, favorites, followed directors and JustWatch list import, as an installable PWA."
+      },
+      "stack": [
+        "TypeScript",
+        "React",
+        "Hono",
+        "SQLite",
+        "Web Push",
+        "Docker"
+      ],
+      "image": "/projects/cliffhanger.jpg",
+      "demoUrl": "https://cliffhanger.minim-labs.app",
+      "private": true,
+      "building": false
+    },
+    {
       "name": {
         "es": "CeArt · Lluvia de palabras",
         "en": "CeArt · Word Rain"
@@ -98,24 +136,6 @@
       ],
       "image": "/projects/ceart.jpg",
       "demoUrl": "https://ceart.minim-labs.app",
-      "private": true,
-      "building": true
-    },
-    {
-      "name": "Fishduction",
-      "summary": {
-        "es": "Juego arcade de pesca alienígena para móvil: baja la garra esquivando monstruos, sube enganchando todos los que puedas y derríbalos a tiros en el aire. Pesca del día igual para todos con racha y resultado compartible, tres planetas con su jefe y un bestiario de 30 especies.",
-        "en": "Alien fishing arcade game for mobile: drop the claw dodging monsters, hook as many as you can on the way up and shoot them out of the sky. A daily catch that's the same for everyone, with streaks and shareable results, three planets with their own boss and a bestiary of 30 species."
-      },
-      "stack": [
-        "TypeScript",
-        "Phaser",
-        "Vite",
-        "Capacitor",
-        "Firebase",
-        "AdMob"
-      ],
-      "image": "/projects/fishduction.jpg",
       "private": true,
       "building": true
     }
