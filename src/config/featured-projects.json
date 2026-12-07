@@ -101,8 +101,8 @@
     {
       "name": "Cliffhanger",
       "summary": {
-        "es": "App para seguir series y películas: qué capítulo toca ver, próximos estrenos y avisos push cuando sale un capítulo nuevo o una película llega a una plataforma en España. Datos de TMDB, favoritos, directores a seguir e importación de listas de JustWatch, como PWA instalable.",
-        "en": "App to track TV shows and movies: which episode is next, upcoming releases and push notifications when a new episode airs or a movie lands on a streaming platform in Spain. TMDB data, favorites, followed directors and JustWatch list import, as an installable PWA."
+        "es": "App para seguir series y películas: qué capítulo toca ver, calendario de estrenos y avisos push cuando sale un capítulo nuevo o una película llega a una plataforma en España. Datos de TMDB, explorar por género, notas propias, estadísticas de visionado, actores y directores favoritos e importación de listas de JustWatch, como PWA instalable.",
+        "en": "App to track TV shows and movies: which episode is next, a release calendar and push notifications when a new episode airs or a movie lands on a streaming platform in Spain. TMDB data, browse by genre, personal ratings, viewing stats, favorite actors and directors and JustWatch list import, as an installable PWA."
       },
       "stack": [
         "TypeScript",
